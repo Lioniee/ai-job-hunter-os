@@ -1,0 +1,29 @@
+# Personal hunt workspace — never commit CVs, trackers, or drafts
+workspace/
+my-applications.csv
+*.pdf
+*.docx
+cv-*.md
+CV-*.md
+resume-*.md
+Resume-*.md
+personal-cv*
+personal-resume*
+*-personal.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
